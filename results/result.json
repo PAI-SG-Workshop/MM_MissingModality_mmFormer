@@ -1,0 +1,17 @@
+{
+ "name": "mm_mmformer",
+ "group": "MM_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "mean test mAP (RGB-D, RGB only, depth only)",
+ "value": 0.8454,
+ "chance": 0.6814,
+ "first10_loss": 0.3146,
+ "last10_loss": 0.03235,
+ "gpu_h": 0.018,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 13:38",
+ "notes": "mmFormer (Zhang et al. 2022): modality-specific conv encoders + intra-modal transformers, inter-modal transformer over the tokens of the present modalities (attention mask), random missing subsets in training. Workshop: classification head instead of the segmentation decoder; 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; per condition [0.893, 0.878, 0.765], reference [0.89, 0.702, 0.452]; seed 777"
+}
